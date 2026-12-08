@@ -188,5 +188,4 @@ make lint test     # ruff + pytest，无需 Ollama 或下载模型
 
 ## 许可证
 
-[Apache-2.0](LICENSE)。最初由 [Wenbo (Alfred) Duan](https://github.com/olioDuan) 作为
-NYU Tandon ECE-6143 机器学习课程的课程项目开发。
+[Apache-2.0](LICENSE) © [Wenbo (Alfred) Duan](https://github.com/olioDuan)。

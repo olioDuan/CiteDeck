@@ -198,5 +198,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-[Apache-2.0](LICENSE). Originally built by [Wenbo (Alfred) Duan](https://github.com/olioDuan)
-as a course project for NYU Tandon's ECE-6143 Machine Learning.
+[Apache-2.0](LICENSE) © [Wenbo (Alfred) Duan](https://github.com/olioDuan).
